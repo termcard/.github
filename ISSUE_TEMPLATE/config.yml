@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Problem with the engine, npx, the MCP server or a plugin
+    url: https://github.com/aepasahan/termcard/issues/new/choose
+    about: The termcard package and its tools live in aepasahan/termcard.
+  - name: Termcard Pro, billing or your account
+    url: https://termcard.dev/account
+    about: Manage your plan there, or email hello@termcard.dev.
+  - name: Report a vulnerability
+    url: https://github.com/aepasahan/termcard/security/advisories/new
+    about: Please report security problems privately.

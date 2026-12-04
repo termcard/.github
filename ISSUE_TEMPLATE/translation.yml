@@ -1,0 +1,26 @@
+name: Translation
+description: Add a language or fix a translation
+labels: [translation, good first issue]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: Korean (ko)
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What would you like to do?
+      options:
+        - Add this language (I'm a native or fluent speaker)
+        - Fix or improve existing strings
+        - Request this language
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: For fixes, quote the current text and your suggestion. Each language is one file in packages/termcard/src/i18n/locales.
